@@ -1,0 +1,34 @@
+{
+ "planners": {
+  "qwen": {"provider": "local", "model": "qwen3.8-27b", "temperature": 1.0, "max_tokens": 64000,
+           "extra": {"top_p": 0.95, "top_k": 20, "min_p": 0.0, "presence_penalty": 0.0}},
+  "claude": {"provider": "deepinfra", "model": "anthropic/claude-opus-5-5", "temperature": 0.7, "max_tokens": 64000,
+             "extra": {"reasoning_effort": "max"}}
+ },
+ "runs": {
+  "claude_main": {"planner": "claude", "about": "Claude Opus 5.5 with card and survey facts"},
+  "qwen_main": {"planner": "qwen", "about": "Qwen3.8-27B with card and survey facts (first plan of Ours, Qwen)"},
+  "qwen_no_facts": {"planner": "qwen", "no_facts": true, "about": "no survey facts in the prompt (second plan of Ours, Qwen)"},
+
+  "qwen_no_card": {"planner": "qwen", "card": false, "about": "no country card"},
+  "qwen_other_card": {"planner": "qwen", "card_from": "another country", "about": "the card of another country"},
+  "qwen_card_without_overlap": {"planner": "qwen", "card_drop_p": true, "about": "card without the surveys that may include the tested homes"},
+  "qwen_no_facts_2": {"planner": "qwen", "no_facts": true, "seed_offset": 1000, "about": "no survey facts, new random seeds"},
+  "qwen_place_only": {"planner": "qwen", "card": false, "no_facts": true, "about": "neither card nor survey facts"},
+
+  "qwen_no_reasoning": {"planner": "qwen", "extra": {"chat_template_kwargs": {"enable_thinking": false}}, "about": "reasoning off"},
+  "qwen_low_effort": {"planner": "qwen", "extra": {"reasoning_effort": "low"}, "about": "low reasoning effort"},
+  "qwen_medium_effort": {"planner": "qwen", "extra": {"reasoning_effort": "medium"}, "about": "medium reasoning effort"},
+  "qwen_temperature_06": {"planner": "qwen", "temperature": 0.6, "about": "temperature 0.6 instead of 1.0"},
+  "qwen_repeat": {"planner": "qwen", "seed_offset": 1000, "about": "same settings, new random seeds"},
+
+  "qwen_no_verifier": {"planner": "qwen", "no_verify": true, "about": "first reply kept as it is"},
+  "qwen_no_repair": {"planner": "qwen", "repair_rounds": 0, "about": "first reply only, verified"},
+  "qwen_five_repairs": {"planner": "qwen", "repair_rounds": 5, "about": "up to 5 repairs instead of 3"},
+  "claude_no_verifier": {"planner": "claude", "no_verify": true, "about": "first reply kept as it is"},
+  "claude_no_repair": {"planner": "claude", "repair_rounds": 0, "about": "first reply only, verified"},
+
+  "qwen_dev_main": {"planner": "qwen", "homes": "development", "max_tokens": 48000, "about": "qwen_main on the development homes"},
+  "qwen_dev_no_facts": {"planner": "qwen", "homes": "development", "max_tokens": 48000, "no_facts": true, "about": "qwen_no_facts on the development homes"}
+ }
+}

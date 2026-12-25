@@ -1,0 +1,51 @@
+dataset	file	md5	url
+crest	CREST_Demand_Model_v2.3.3.xlsm	974a748ba75d14af66632f796cc68359	https://ndownloader.figshare.com/files/22693271
+emarc	eMARC_household_survey_summary.xlsx	34936e9a9b0cd8470dedecdb96df112e	https://dataverse.harvard.edu/api/access/datafile/4877316?format=original
+emarc	Household-Deployment_basic_info.xlsx	456431d8d75cf0252f1324aa7a769eb6	https://dataverse.harvard.edu/api/access/datafile/4877313?format=original
+emarc	eMARC_load_blocks.csv	0594ae99cc80922b13b6a11c16578efe	https://dataverse.harvard.edu/api/access/datafile/4877314
+goiener	metadata.csv	1876a8fe4f0c22080e9c7936e1b0cfde	https://zenodo.org/records/7362094/files/metadata.csv?download=1
+goiener	raw.tzst	6af6b9f6baddf82b7a2a663186e1e1e4	https://zenodo.org/records/7362094/files/raw.tzst?download=1
+ideal	00README.txt	471a4a462c56480ec8f6e9699b84f24b	https://datashare.ed.ac.uk/bitstreams/4114ecf7-fa19-45ff-9244-8a360d7cabf0/download
+ideal	00LICENSE.txt	fae6fb8f64bad88e96f35c8c2129151e	https://datashare.ed.ac.uk/bitstreams/afed5b99-fb73-4d53-91e1-453882e8fc88/download
+ideal	metadata_and_surveys.zip	910db8febadab9cc4a034afdb1a271ea	https://datashare.ed.ac.uk/bitstreams/1d0a6b9d-cc42-40a7-9f7b-43f28dd44bc5/download
+ideal	household_sensors.zip	11e484d8eca21697c163721cf625c53e	https://datashare.ed.ac.uk/bitstreams/32316855-78ab-4279-8543-2992b12d322f/download
+ceew	CEEW - ReadMe.txt	ae3ed7fc5f4cc7c8c8617af6e45d7a43	https://dataverse.harvard.edu/api/access/datafile/5425483
+ceew	CEEW - Smart meter data Bareilly 2019.csv	-	https://dataverse.harvard.edu/api/access/datafile/5425325?format=original
+ceew	CEEW - Smart meter data Bareilly 2020.csv	d1ede7431f8e3fdcc222cb6a79b7c953	https://dataverse.harvard.edu/api/access/datafile/5425310
+ceew	CEEW - Smart meter data Bareilly 2021.csv	702bb17fde316506e6b7dac3ab0cb9b9	https://dataverse.harvard.edu/api/access/datafile/5425314
+ceew	CEEW - Smart meter data Mathura 2019.csv	e481f667ac4722eeeb7566d9ca1a6aad	https://dataverse.harvard.edu/api/access/datafile/5425311
+ceew	CEEW - Smart meter data Mathura 2020.csv	b36680e009fa8879e2757b27e64d6043	https://dataverse.harvard.edu/api/access/datafile/5425313
+ceew	CEEW - Smart meter data Mathura 2021.csv	-	https://dataverse.harvard.edu/api/access/datafile/5425312?format=original
+minigrid	customers.parquet	3d0240bc1334d9ce602c6aa055c9e07d	https://zenodo.org/records/22149102/files/customers.parquet?download=1
+minigrid	meteringbasestations.parquet	0b23d5f044b758ccc5b71d1d6581bb75	https://zenodo.org/records/22149102/files/meteringbasestations.parquet?download=1
+minigrid	meteringplatformtariffs.parquet	1b7ada52aaef2a24e7269218a9c38ff7	https://zenodo.org/records/22149102/files/meteringplatformtariffs.parquet?download=1
+minigrid	minigridprojects.parquet	0f22a1744188f5ba26bc7bb1590b9b57	https://zenodo.org/records/22149102/files/minigridprojects.parquet?download=1
+minigrid	paymentconfirmations.parquet	48d6346542d5ed00e3517db92315467f	https://zenodo.org/records/22149102/files/paymentconfirmations.parquet?download=1
+minigrid	paymentvalidations.parquet	b9aa4e96fffabe869a3c719d9824ac92	https://zenodo.org/records/22149102/files/paymentvalidations.parquet?download=1
+minigrid	sparkmeterreadings_clean_Akipelai.parquet	539d0c6841538cf8d06b8c787c09c6b7	https://zenodo.org/records/22149102/files/sparkmeterreadings_clean_Akipelai.parquet?download=1
+minigrid	sparkmeterreadings_clean_Balep.parquet	9ee8c06b06403e167ae92d428cc40c60	https://zenodo.org/records/22149102/files/sparkmeterreadings_clean_Balep.parquet?download=1
+minigrid	sparkmeterreadings_clean_Bendeghe-Afi.parquet	6c08e64e67d2b7e37e659da611bc1ae8	https://zenodo.org/records/22149102/files/sparkmeterreadings_clean_Bendeghe-Afi.parquet?download=1
+minigrid	sparkmeterreadings_clean_Ekong_Anaku.parquet	704ccaa6b80f428b08b6d2161823cea4	https://zenodo.org/records/22149102/files/sparkmeterreadings_clean_Ekong_Anaku.parquet?download=1
+minigrid	sparkmeterreadings_clean_Emereoke.parquet	d8f536126963a9877e5a1633f8d1e5ef	https://zenodo.org/records/22149102/files/sparkmeterreadings_clean_Emereoke.parquet?download=1
+minigrid	sparkmeterreadings_clean_Kakuma_3A.parquet	8975b197d5b97d54c146ef8d507a79c4	https://zenodo.org/records/22149102/files/sparkmeterreadings_clean_Kakuma_3A.parquet?download=1
+minigrid	sparkmeterreadings_clean_Kalobeyei_Settlement_Village_1A.parquet	367f4e55c2783703989d3782a23b456f	https://zenodo.org/records/22149102/files/sparkmeterreadings_clean_Kalobeyei_Settlement_Village_1A.parquet?download=1
+minigrid	sparkmeterreadings_clean_Kalobeyei_Settlement_Village_1B.parquet	23e87e18e7e00ce08f46ebb30c8e218e	https://zenodo.org/records/22149102/files/sparkmeterreadings_clean_Kalobeyei_Settlement_Village_1B.parquet?download=1
+minigrid	sparkmeterreadings_clean_Kalobeyei_Settlement_Village_2A.parquet	f6fcd810748f8958556df3be76122665	https://zenodo.org/records/22149102/files/sparkmeterreadings_clean_Kalobeyei_Settlement_Village_2A.parquet?download=1
+minigrid	sparkmeterreadings_clean_Kalobeyei_Settlement_Village_2B.parquet	4391c190a7ae2ee2f9c1ae2228955cd0	https://zenodo.org/records/22149102/files/sparkmeterreadings_clean_Kalobeyei_Settlement_Village_2B.parquet?download=1
+minigrid	sparkmeterreadings_clean_Kalobeyei_Settlement_Village_3A.parquet	616b55fcdb4d1ce35aaba34d6ddaadc9	https://zenodo.org/records/22149102/files/sparkmeterreadings_clean_Kalobeyei_Settlement_Village_3A.parquet?download=1
+minigrid	sparkmeterreadings_clean_Kalobeyei_Town.parquet	9d40196fe0b58e42f202390717354508	https://zenodo.org/records/22149102/files/sparkmeterreadings_clean_Kalobeyei_Town.parquet?download=1
+minigrid	sparkmeterreadings_clean_Kangitan_Kori.parquet	ad41ffdcc77c84e804840f8e9b1cbd3d	https://zenodo.org/records/22149102/files/sparkmeterreadings_clean_Kangitan_Kori.parquet?download=1
+minigrid	sparkmeterreadings_clean_Kapelbok.parquet	ab0e8498a615147800179fdeb7f8fbef	https://zenodo.org/records/22149102/files/sparkmeterreadings_clean_Kapelbok.parquet?download=1
+minigrid	sparkmeterreadings_clean_Katiko.parquet	38008a0c56680094775f7d082ccac166	https://zenodo.org/records/22149102/files/sparkmeterreadings_clean_Katiko.parquet?download=1
+minigrid	sparkmeterreadings_clean_Locheremoit.parquet	0a9653af76bd87d34df132c737f0fc92	https://zenodo.org/records/22149102/files/sparkmeterreadings_clean_Locheremoit.parquet?download=1
+minigrid	sparkmeterreadings_clean_Lomekwi.parquet	eeab8dfe58bf7c522779f75926d62195	https://zenodo.org/records/22149102/files/sparkmeterreadings_clean_Lomekwi.parquet?download=1
+minigrid	sparkmeterreadings_clean_Lorengelup.parquet	9c0aa277e3220981713a0080fc70fcc4	https://zenodo.org/records/22149102/files/sparkmeterreadings_clean_Lorengelup.parquet?download=1
+minigrid	sparkmeterreadings_clean_Nakukulas.parquet	be94253e2615dd92f3b3cc8f3a25ce99	https://zenodo.org/records/22149102/files/sparkmeterreadings_clean_Nakukulas.parquet?download=1
+minigrid	sparkmeterreadings_clean_Ndeda.parquet	5a87036d948b48fcb3c4641bdda3f4b2	https://zenodo.org/records/22149102/files/sparkmeterreadings_clean_Ndeda.parquet?download=1
+minigrid	sparkmeterreadings_clean_Ngurunit.parquet	67dc96d8ad31f7d62b662a1ac7318840	https://zenodo.org/records/22149102/files/sparkmeterreadings_clean_Ngurunit.parquet?download=1
+minigrid	sparkmeterreadings_clean_Olkiramatian.parquet	a234a0c0e4fd47bc3ea1ba0cd4800ad8	https://zenodo.org/records/22149102/files/sparkmeterreadings_clean_Olkiramatian.parquet?download=1
+minigrid	sparkmeterreadings_clean_Oloibiri.parquet	e71b9aa6b983d3260f931583a57d8754	https://zenodo.org/records/22149102/files/sparkmeterreadings_clean_Oloibiri.parquet?download=1
+minigrid	sparkmeterreadings_clean_Opu.parquet	42da5da9e6242a8527af28c4d8decd3c	https://zenodo.org/records/22149102/files/sparkmeterreadings_clean_Opu.parquet?download=1
+minigrid	sparkmeterreadings_clean_Oyamo.parquet	6675da8063f2c65d0face685d38f44f3	https://zenodo.org/records/22149102/files/sparkmeterreadings_clean_Oyamo.parquet?download=1
+minigrid	sparkmeterreadings_clean_Ozuzu.parquet	8fa3ed96a7fc7d411e142b3ef134bb64	https://zenodo.org/records/22149102/files/sparkmeterreadings_clean_Ozuzu.parquet?download=1
+minigrid	sparkmeterreadings_clean_Ringiti.parquet	4c89d8d3837d9d0e97d31f5d3056060e	https://zenodo.org/records/22149102/files/sparkmeterreadings_clean_Ringiti.parquet?download=1

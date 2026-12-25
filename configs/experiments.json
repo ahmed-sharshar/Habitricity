@@ -1,0 +1,66 @@
+{
+ "methods": {
+  "claude": {"label": "Ours, Claude Opus 5.5", "plans": ["claude_main"]},
+  "qwen": {"label": "Ours, Qwen3.8-27B", "plans": ["qwen_main", "qwen_no_facts"]},
+  "qwen_one_plan": {"label": "Ours, Qwen3.8-27B, one plan", "plans": ["qwen_main"]},
+  "crest": {"label": "CREST"},
+  "ramp": {"label": "RAMP"},
+  "survey": {"label": "Survey rules"},
+  "fixed": {"label": "Fixed timetable"},
+  "buildocc": {"label": "BuildOcc"},
+  "lpg": {"label": "LoadProfileGenerator"},
+  "wattcouncil": {"label": "WattCouncil"}
+ },
+ "inputs": {
+  "What the planner is told": {
+   "no_card": {"label": "No country card", "plans": ["qwen_no_card"]},
+   "other_card": {"label": "Card of another country", "plans": ["qwen_other_card"]},
+   "card_without_overlap": {"label": "Card without overlapping surveys", "plans": ["qwen_card_without_overlap"]},
+   "no_facts": {"label": "No survey facts in the prompt", "plans": ["qwen_no_facts"]},
+   "no_facts_2": {"label": "No survey facts, new random seeds", "plans": ["qwen_no_facts_2"]},
+   "no_facts_anywhere": {"label": "No survey facts in prompt or engine", "plans": ["qwen_no_facts"], "no_survey": true},
+   "place_only": {"label": "Neither card nor survey facts", "plans": ["qwen_place_only"]},
+   "place_only_anywhere": {"label": "No card, no survey facts anywhere", "plans": ["qwen_place_only"], "no_survey": true}
+  },
+  "How the planner is run": {
+   "no_reasoning": {"label": "No reasoning", "plans": ["qwen_no_reasoning"]},
+   "low_effort": {"label": "Low reasoning effort", "plans": ["qwen_low_effort"]},
+   "medium_effort": {"label": "Medium reasoning effort", "plans": ["qwen_medium_effort"]},
+   "temperature_06": {"label": "Temperature 0.6 instead of 1.0", "plans": ["qwen_temperature_06"]},
+   "repeat": {"label": "Same settings, new random seeds", "plans": ["qwen_repeat"]}
+  },
+  "Better planners": {
+   "two_plans_same_input": {"label": "Two plans, same input", "plans": ["qwen_main", "qwen_repeat"]},
+   "two_plans": {"label": "Two plans, one without survey facts", "plans": ["qwen_main", "qwen_no_facts"]},
+   "two_plans_again": {"label": "The same with a new second plan", "plans": ["qwen_main", "qwen_no_facts_2"]},
+   "two_plans_no_facts": {"label": "Two plans, both without survey facts", "plans": ["qwen_no_facts", "qwen_no_facts_2"]},
+   "claude_planner": {"label": "Claude instead of Qwen", "plans": ["claude_main"]}
+  }
+ },
+ "parts": {
+  "Sampler and engine": {
+   "without_all": {"label": "All six parts below removed", "without": "all"},
+   "one_day_per_date": {"label": "One day per date, not 8", "without": "days"},
+   "without_timing": {"label": "No minimum spread", "without": "timing"},
+   "without_cooking": {"label": "No duty cycle for cooking", "without": "cooking"},
+   "without_climate": {"label": "Simpler AC and fans", "without": "climate"},
+   "without_base_load": {"label": "No base load (3 datasets)", "without": "base_load"},
+   "without_local": {"label": "No local values (2 datasets)", "without": "local"}
+  },
+  "Verifier": {
+   "no_verifier": {"label": "No verifier", "plans": ["{planner}_no_verifier"]},
+   "no_repair": {"label": "No repair", "plans": ["{planner}_no_repair"]},
+   "five_repairs": {"label": "Up to 5 repairs, not 3", "plans": ["{planner}_five_repairs"], "planners": ["qwen"]}
+  },
+  "Evaluation": {
+   "five_dates": {"label": "5 dates per task, not 3", "dates_per_task": 5},
+   "sixteen_days": {"label": "16 days per date, not 8", "days_per_date": 16}
+  }
+ },
+ "development": {
+  "dev_one_plan": {"label": "One plan", "plans": ["qwen_dev_main"], "homes": "development"},
+  "dev_no_facts": {"label": "No survey facts in the prompt", "plans": ["qwen_dev_no_facts"], "homes": "development"},
+  "dev_two_plans": {"label": "Two plans, one without survey facts", "plans": ["qwen_dev_main", "qwen_dev_no_facts"], "homes": "development"},
+  "dev_crest": {"label": "CREST", "method": "crest", "homes": "development"}
+ }
+}

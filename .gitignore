@@ -1,0 +1,10 @@
+# secrets
+.env
+# data and results are made by the scripts
+/data/
+/outputs/
+# Python
+__pycache__/
+*.pyc
+.pytest_cache/
+.venv*/

@@ -1,0 +1,4 @@
+The code checks found these problems in your behaviour model:
+$violations
+
+Return the complete corrected behaviour model as one JSON object (the same schema). Fix every problem listed and keep everything else as it was unless a fix requires a change.

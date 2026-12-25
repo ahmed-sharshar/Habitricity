@@ -1,0 +1,28 @@
+Household: $household_id
+Place and time: $place; season $season ($months), years $years. Days to plan: every day of the week (weekdays and weekends).
+Weather this season: $weather
+Daylight: dark (lights needed) roughly before $light_on and after $light_off.
+
+Survey facts:
+$facts
+
+Roster (use exactly these member ids):
+$roster
+
+Systems recorded: space heating $space_heating; water heating $water_heating; cooking $cooking.
+
+Devices recorded by the survey (counts are true; 0 means the home does not have one):
+$recorded
+
+Device menu for devices the survey did not record (declare a count in "ownership" only if this household is likely to have them):
+$menu
+
+Water uses (no device needed): shower (shower_type electric, pumped or mixer), bath, hot_water (litres of warm water per use).
+
+Device limits (minutes per use) for devices that need duration_min:
+$limits
+
+Lighting: $lighting
+
+JSON schema of the answer:
+$schema
